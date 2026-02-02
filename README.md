@@ -1,16 +1,51 @@
-## Hi there 👋
+# 🚀 TechEyrie
 
-<!--
-**TechEyrie-Solutions/TechEyrie-Solutions** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**TechEyrie** is a technology solutions company delivering custom digital platforms, intelligent system with data visualization, and automation systems for business.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Services
+
+### 🌐 Web Design & Development
+- WordPress, Webflow, Shopify, Drupal, Magento
+- WooCommerce & Custom Plugins
+- CMS & Headless CMS Solutions
+- Migration, Maintenance & Optimization
+
+### 🤖 Artificial Intelligence
+- AI Consulting & Strategy
+- AI Agents & Chatbots
+- LLM Deployment & Fine-Tuning
+- RAG-Based AI Systems
+- Computer Vision & NLP
+
+### ⚙️ Automation & Business Intelligence
+- Intelligent RPA Automation
+- Power BI Implementation & Governance
+- Python & Workflow Automation
+- Data Engineering & Analytics
+
+### ⛓️ Blockchain & Web3
+- Smart Contracts (Solidity)
+- Tokenization & DeFi
+- ERC-20 / ERC-721 / ERC-1155
+- Polygon, Solana, IPFS
+
+### ☁️ Cloud & Integrations
+- AWS & Azure Data Engineering
+- CRM Integrations (Zoho, Salesforce, Odoo)
+- API & Third-Party Integrations
+
+---
+
+## 🧠 Tech Stack
+**Frontend:** React, Next.js, Vue, Svelte  
+**Backend:** Node.js, NestJS, Laravel, Django  
+**Mobile:** Flutter, React Native  
+**Cloud:** AWS, Azure  
+
+---
+
+## 🤝 Work With Us
+📩 Contact: dev@thetecheyrie.com
+🌐 Website: thetecheyrie.com
